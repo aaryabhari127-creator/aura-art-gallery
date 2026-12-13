@@ -1,0 +1,1 @@
+Open index.html using VS Code Live Server. Upload contents to GitHub Pages. Fictional artists and prices; original programmatic SVG illustrations. Forms and cart are demonstrations. No video included. Test all pages before submission. AI-generated starter; customize and disclose use.
